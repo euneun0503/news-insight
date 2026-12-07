@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T10:57:29+09:00",
- "probe_day": "2026-11-29",
+ "updated_at": "2026-12-07T10:54:01+09:00",
+ "probe_day": "2026-12-06",
  "categories": [
   "종합",
   "방송/통신",
@@ -652,7 +652,7 @@
    "in_list": false
   },
   "417": {
-   "name": "동행미디어 시대",
+   "name": "시대신문",
    "cat": "인터넷",
    "ranking": true,
    "views": false,
