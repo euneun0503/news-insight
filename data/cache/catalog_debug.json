@@ -2,7 +2,7 @@
  "https://news.naver.com/main/officeList.naver": {
   "status": 200,
   "final": "https://news.naver.com/main/officeList.naver",
-  "len": 329815
+  "len": 331119
  },
  "https://media.naver.com/channel/settings": {
   "status": 200,
@@ -10,41 +10,41 @@
   "len": 364187
  },
  "count_check": {
-  "346 2026-12-13": {
+  "346 2026-12-20": {
    "fast": 2,
    "detail": 22
   },
-  "346 2026-12-12": {
+  "346 2026-12-19": {
    "fast": 2,
    "detail": 25
   },
-  "346 2026-12-11": {
+  "346 2026-12-18": {
    "fast": 2,
-   "detail": 55
+   "detail": 51
   },
-  "296 2026-12-13": {
+  "296 2026-12-20": {
    "fast": 2,
-   "detail": 28
+   "detail": 21
   },
-  "296 2026-12-12": {
+  "296 2026-12-19": {
    "fast": 2,
-   "detail": 27
+   "detail": 22
   },
-  "296 2026-12-11": {
+  "296 2026-12-18": {
    "fast": 2,
-   "detail": 43
+   "detail": 37
   },
-  "001 2026-12-13": {
+  "001 2026-12-20": {
    "fast": 2,
-   "detail": 937
+   "detail": 972
   },
-  "001 2026-12-12": {
+  "001 2026-12-19": {
    "fast": 2,
-   "detail": 566
+   "detail": 790
   },
-  "001 2026-12-11": {
+  "001 2026-12-18": {
    "fast": 2,
-   "detail": 2058
+   "detail": 1977
   }
  },
  "pages_found": 87,
